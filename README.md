@@ -9,19 +9,6 @@ Size: 1,470 employee records with 35+ features including age, department, job ro
 * Microsoft Excel: Data cleaning, preprocessing, and basic analysis
 * Power BI: Data modeling, DAX measures, interactive dashboards, and data visualization
 # Steps Performed 
-* Cleaning-
-  1.  Removed duplicates and checked missing values
-  2. Standardized salary slabs, experience ranges, and categorical fields
-  3. Prepared clean data for analysis using Excel and Power BI
-* Analysis-
-  1. Analyzed attrition trends by department, job role, salary, and years of experience
-  2. Calculated key metrics such as attrition rate, average income, and tenure
-  3. Identified high-risk attrition segments and compensation outliers.
-* Visualization -
-  1. Built interactive Power BI dashboards with KPIs, charts, and slicers
-  2. Visualized attrition by salary slabs, department, age group, and experience
-  3. Designed dashboards for easy interpretation and business decision-making
-# Steps Performed 
 * Data Cleaning
   1. Checked missing values and removed duplicates
   2. Standardized salary slabs and categorical fields
